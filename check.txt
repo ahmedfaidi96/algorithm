@@ -1,0 +1,28 @@
+BEGIN
+    length ← 0
+    words ← 1
+    vowels ← 0
+
+    READ character c
+
+    WHILE c ≠ '.' DO
+        length ← length + 1
+
+        IF c = ' ' THEN
+            words ← words + 1
+        ENDIF
+
+        IF c ∈ {'a','e','i','o','u','A','E','I','O','U'} THEN
+            vowels ← vowels + 1
+        ENDIF
+
+        READ character c
+    ENDWHILE
+
+    // Count the point
+    length ← length + 1
+
+    DISPLAY "Length of sentence = ", length
+    DISPLAY "Number of words = ", words
+    DISPLAY "Number of vowels = ", vowels
+END
